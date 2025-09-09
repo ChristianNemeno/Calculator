@@ -30,30 +30,30 @@
         {
             textBox1 = new TextBox();
             tableLayoutPanel1 = new TableLayoutPanel();
-            button1 = new Button();
-            button2 = new Button();
-            button3 = new Button();
-            button4 = new Button();
-            button5 = new Button();
-            button6 = new Button();
-            button7 = new Button();
-            button8 = new Button();
-            button9 = new Button();
-            button10 = new Button();
-            button11 = new Button();
-            button12 = new Button();
-            button13 = new Button();
-            button14 = new Button();
-            button15 = new Button();
-            button16 = new Button();
-            button17 = new Button();
-            button18 = new Button();
-            button19 = new Button();
-            button20 = new Button();
+            buttonEqual = new Button();
+            buttonDecimal = new Button();
+            buttonZero = new Button();
             button21 = new Button();
-            button22 = new Button();
-            button23 = new Button();
-            button24 = new Button();
+            buttonAdd = new Button();
+            buttonThree = new Button();
+            buttonTwo = new Button();
+            buttonOne = new Button();
+            buttonSubtract = new Button();
+            buttonSix = new Button();
+            buttonFive = new Button();
+            buttonFour = new Button();
+            buttonMultiply = new Button();
+            buttonNine = new Button();
+            buttonEight = new Button();
+            buttonSeven = new Button();
+            buttonDivide = new Button();
+            button7 = new Button();
+            button6 = new Button();
+            button5 = new Button();
+            buttonBackSpace = new Button();
+            buttonC = new Button();
+            buttonCE = new Button();
+            buttonPercent = new Button();
             tableLayoutPanel1.SuspendLayout();
             SuspendLayout();
             // 
@@ -74,30 +74,30 @@
             tableLayoutPanel1.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 25F));
             tableLayoutPanel1.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 25F));
             tableLayoutPanel1.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 25F));
-            tableLayoutPanel1.Controls.Add(button24, 3, 5);
-            tableLayoutPanel1.Controls.Add(button23, 2, 5);
-            tableLayoutPanel1.Controls.Add(button22, 1, 5);
+            tableLayoutPanel1.Controls.Add(buttonEqual, 3, 5);
+            tableLayoutPanel1.Controls.Add(buttonDecimal, 2, 5);
+            tableLayoutPanel1.Controls.Add(buttonZero, 1, 5);
             tableLayoutPanel1.Controls.Add(button21, 0, 5);
-            tableLayoutPanel1.Controls.Add(button20, 3, 4);
-            tableLayoutPanel1.Controls.Add(button19, 2, 4);
-            tableLayoutPanel1.Controls.Add(button18, 1, 4);
-            tableLayoutPanel1.Controls.Add(button17, 0, 4);
-            tableLayoutPanel1.Controls.Add(button16, 3, 3);
-            tableLayoutPanel1.Controls.Add(button15, 2, 3);
-            tableLayoutPanel1.Controls.Add(button14, 1, 3);
-            tableLayoutPanel1.Controls.Add(button13, 0, 3);
-            tableLayoutPanel1.Controls.Add(button12, 3, 2);
-            tableLayoutPanel1.Controls.Add(button11, 2, 2);
-            tableLayoutPanel1.Controls.Add(button10, 1, 2);
-            tableLayoutPanel1.Controls.Add(button9, 0, 2);
-            tableLayoutPanel1.Controls.Add(button8, 3, 1);
+            tableLayoutPanel1.Controls.Add(buttonAdd, 3, 4);
+            tableLayoutPanel1.Controls.Add(buttonThree, 2, 4);
+            tableLayoutPanel1.Controls.Add(buttonTwo, 1, 4);
+            tableLayoutPanel1.Controls.Add(buttonOne, 0, 4);
+            tableLayoutPanel1.Controls.Add(buttonSubtract, 3, 3);
+            tableLayoutPanel1.Controls.Add(buttonSix, 2, 3);
+            tableLayoutPanel1.Controls.Add(buttonFive, 1, 3);
+            tableLayoutPanel1.Controls.Add(buttonFour, 0, 3);
+            tableLayoutPanel1.Controls.Add(buttonMultiply, 3, 2);
+            tableLayoutPanel1.Controls.Add(buttonNine, 2, 2);
+            tableLayoutPanel1.Controls.Add(buttonEight, 1, 2);
+            tableLayoutPanel1.Controls.Add(buttonSeven, 0, 2);
+            tableLayoutPanel1.Controls.Add(buttonDivide, 3, 1);
             tableLayoutPanel1.Controls.Add(button7, 2, 1);
             tableLayoutPanel1.Controls.Add(button6, 1, 1);
             tableLayoutPanel1.Controls.Add(button5, 0, 1);
-            tableLayoutPanel1.Controls.Add(button4, 3, 0);
-            tableLayoutPanel1.Controls.Add(button3, 2, 0);
-            tableLayoutPanel1.Controls.Add(button2, 1, 0);
-            tableLayoutPanel1.Controls.Add(button1, 0, 0);
+            tableLayoutPanel1.Controls.Add(buttonBackSpace, 3, 0);
+            tableLayoutPanel1.Controls.Add(buttonC, 2, 0);
+            tableLayoutPanel1.Controls.Add(buttonCE, 1, 0);
+            tableLayoutPanel1.Controls.Add(buttonPercent, 0, 0);
             tableLayoutPanel1.Dock = DockStyle.Fill;
             tableLayoutPanel1.Location = new Point(0, 50);
             tableLayoutPanel1.Name = "tableLayoutPanel1";
@@ -110,206 +110,39 @@
             tableLayoutPanel1.RowStyles.Add(new RowStyle(SizeType.Percent, 16.666666F));
             tableLayoutPanel1.Size = new Size(800, 479);
             tableLayoutPanel1.TabIndex = 1;
+            tableLayoutPanel1.Click += NumberButton_Clicked;
             // 
-            // button1
+            // buttonEqual
             // 
-            button1.Dock = DockStyle.Fill;
-            button1.Location = new Point(3, 3);
-            button1.Name = "button1";
-            button1.Size = new Size(194, 73);
-            button1.TabIndex = 0;
-            button1.Text = "button1";
-            button1.UseVisualStyleBackColor = true;
+            buttonEqual.Dock = DockStyle.Fill;
+            buttonEqual.Location = new Point(603, 398);
+            buttonEqual.Name = "buttonEqual";
+            buttonEqual.Size = new Size(194, 78);
+            buttonEqual.TabIndex = 23;
+            buttonEqual.Text = "=";
+            buttonEqual.UseVisualStyleBackColor = true;
             // 
-            // button2
+            // buttonDecimal
             // 
-            button2.Dock = DockStyle.Fill;
-            button2.Location = new Point(203, 3);
-            button2.Name = "button2";
-            button2.Size = new Size(194, 73);
-            button2.TabIndex = 1;
-            button2.Text = "button2";
-            button2.UseVisualStyleBackColor = true;
+            buttonDecimal.Dock = DockStyle.Fill;
+            buttonDecimal.Location = new Point(403, 398);
+            buttonDecimal.Name = "buttonDecimal";
+            buttonDecimal.Size = new Size(194, 78);
+            buttonDecimal.TabIndex = 22;
+            buttonDecimal.Text = ".";
+            buttonDecimal.UseVisualStyleBackColor = true;
+            buttonDecimal.Click += NumberButton_Clicked;
             // 
-            // button3
+            // buttonZero
             // 
-            button3.Dock = DockStyle.Fill;
-            button3.Location = new Point(403, 3);
-            button3.Name = "button3";
-            button3.Size = new Size(194, 73);
-            button3.TabIndex = 2;
-            button3.Text = "button3";
-            button3.UseVisualStyleBackColor = true;
-            // 
-            // button4
-            // 
-            button4.Dock = DockStyle.Fill;
-            button4.Location = new Point(603, 3);
-            button4.Name = "button4";
-            button4.Size = new Size(194, 73);
-            button4.TabIndex = 3;
-            button4.Text = "button4";
-            button4.UseVisualStyleBackColor = true;
-            // 
-            // button5
-            // 
-            button5.Dock = DockStyle.Fill;
-            button5.Location = new Point(3, 82);
-            button5.Name = "button5";
-            button5.Size = new Size(194, 73);
-            button5.TabIndex = 4;
-            button5.Text = "button5";
-            button5.UseVisualStyleBackColor = true;
-            // 
-            // button6
-            // 
-            button6.Dock = DockStyle.Fill;
-            button6.Location = new Point(203, 82);
-            button6.Name = "button6";
-            button6.Size = new Size(194, 73);
-            button6.TabIndex = 5;
-            button6.Text = "button6";
-            button6.UseVisualStyleBackColor = true;
-            // 
-            // button7
-            // 
-            button7.Dock = DockStyle.Fill;
-            button7.Location = new Point(403, 82);
-            button7.Name = "button7";
-            button7.Size = new Size(194, 73);
-            button7.TabIndex = 6;
-            button7.Text = "button7";
-            button7.UseVisualStyleBackColor = true;
-            // 
-            // button8
-            // 
-            button8.Dock = DockStyle.Fill;
-            button8.Location = new Point(603, 82);
-            button8.Name = "button8";
-            button8.Size = new Size(194, 73);
-            button8.TabIndex = 7;
-            button8.Text = "button8";
-            button8.UseVisualStyleBackColor = true;
-            // 
-            // button9
-            // 
-            button9.Dock = DockStyle.Fill;
-            button9.Location = new Point(3, 161);
-            button9.Name = "button9";
-            button9.Size = new Size(194, 73);
-            button9.TabIndex = 8;
-            button9.Text = "button9";
-            button9.UseVisualStyleBackColor = true;
-            // 
-            // button10
-            // 
-            button10.Dock = DockStyle.Fill;
-            button10.Location = new Point(203, 161);
-            button10.Name = "button10";
-            button10.Size = new Size(194, 73);
-            button10.TabIndex = 9;
-            button10.Text = "button10";
-            button10.UseVisualStyleBackColor = true;
-            // 
-            // button11
-            // 
-            button11.Dock = DockStyle.Fill;
-            button11.Location = new Point(403, 161);
-            button11.Name = "button11";
-            button11.Size = new Size(194, 73);
-            button11.TabIndex = 10;
-            button11.Text = "button11";
-            button11.UseVisualStyleBackColor = true;
-            // 
-            // button12
-            // 
-            button12.Dock = DockStyle.Fill;
-            button12.Location = new Point(603, 161);
-            button12.Name = "button12";
-            button12.Size = new Size(194, 73);
-            button12.TabIndex = 11;
-            button12.Text = "button12";
-            button12.UseVisualStyleBackColor = true;
-            // 
-            // button13
-            // 
-            button13.Dock = DockStyle.Fill;
-            button13.Location = new Point(3, 240);
-            button13.Name = "button13";
-            button13.Size = new Size(194, 73);
-            button13.TabIndex = 12;
-            button13.Text = "button13";
-            button13.UseVisualStyleBackColor = true;
-            // 
-            // button14
-            // 
-            button14.Dock = DockStyle.Fill;
-            button14.Location = new Point(203, 240);
-            button14.Name = "button14";
-            button14.Size = new Size(194, 73);
-            button14.TabIndex = 13;
-            button14.Text = "button14";
-            button14.UseVisualStyleBackColor = true;
-            // 
-            // button15
-            // 
-            button15.Dock = DockStyle.Fill;
-            button15.Location = new Point(403, 240);
-            button15.Name = "button15";
-            button15.Size = new Size(194, 73);
-            button15.TabIndex = 14;
-            button15.Text = "button15";
-            button15.UseVisualStyleBackColor = true;
-            // 
-            // button16
-            // 
-            button16.Dock = DockStyle.Fill;
-            button16.Location = new Point(603, 240);
-            button16.Name = "button16";
-            button16.Size = new Size(194, 73);
-            button16.TabIndex = 15;
-            button16.Text = "button16";
-            button16.UseVisualStyleBackColor = true;
-            // 
-            // button17
-            // 
-            button17.Dock = DockStyle.Fill;
-            button17.Location = new Point(3, 319);
-            button17.Name = "button17";
-            button17.Size = new Size(194, 73);
-            button17.TabIndex = 16;
-            button17.Text = "button17";
-            button17.UseVisualStyleBackColor = true;
-            // 
-            // button18
-            // 
-            button18.Dock = DockStyle.Fill;
-            button18.Location = new Point(203, 319);
-            button18.Name = "button18";
-            button18.Size = new Size(194, 73);
-            button18.TabIndex = 17;
-            button18.Text = "button18";
-            button18.UseVisualStyleBackColor = true;
-            // 
-            // button19
-            // 
-            button19.Dock = DockStyle.Fill;
-            button19.Location = new Point(403, 319);
-            button19.Name = "button19";
-            button19.Size = new Size(194, 73);
-            button19.TabIndex = 18;
-            button19.Text = "button19";
-            button19.UseVisualStyleBackColor = true;
-            // 
-            // button20
-            // 
-            button20.Dock = DockStyle.Fill;
-            button20.Location = new Point(603, 319);
-            button20.Name = "button20";
-            button20.Size = new Size(194, 73);
-            button20.TabIndex = 19;
-            button20.Text = "button20";
-            button20.UseVisualStyleBackColor = true;
+            buttonZero.Dock = DockStyle.Fill;
+            buttonZero.Location = new Point(203, 398);
+            buttonZero.Name = "buttonZero";
+            buttonZero.Size = new Size(194, 78);
+            buttonZero.TabIndex = 21;
+            buttonZero.Text = "0";
+            buttonZero.UseVisualStyleBackColor = true;
+            buttonZero.Click += NumberButton_Clicked;
             // 
             // button21
             // 
@@ -318,38 +151,217 @@
             button21.Name = "button21";
             button21.Size = new Size(194, 78);
             button21.TabIndex = 20;
-            button21.Text = "button21";
+            button21.Text = "Placeholder";
             button21.UseVisualStyleBackColor = true;
             // 
-            // button22
+            // buttonAdd
             // 
-            button22.Dock = DockStyle.Fill;
-            button22.Location = new Point(203, 398);
-            button22.Name = "button22";
-            button22.Size = new Size(194, 78);
-            button22.TabIndex = 21;
-            button22.Text = "button22";
-            button22.UseVisualStyleBackColor = true;
+            buttonAdd.Dock = DockStyle.Fill;
+            buttonAdd.Location = new Point(603, 319);
+            buttonAdd.Name = "buttonAdd";
+            buttonAdd.Size = new Size(194, 73);
+            buttonAdd.TabIndex = 19;
+            buttonAdd.Text = "+";
+            buttonAdd.UseVisualStyleBackColor = true;
             // 
-            // button23
+            // buttonThree
             // 
-            button23.Dock = DockStyle.Fill;
-            button23.Location = new Point(403, 398);
-            button23.Name = "button23";
-            button23.Size = new Size(194, 78);
-            button23.TabIndex = 22;
-            button23.Text = "button23";
-            button23.UseVisualStyleBackColor = true;
+            buttonThree.Dock = DockStyle.Fill;
+            buttonThree.Location = new Point(403, 319);
+            buttonThree.Name = "buttonThree";
+            buttonThree.Size = new Size(194, 73);
+            buttonThree.TabIndex = 18;
+            buttonThree.Text = "3";
+            buttonThree.UseVisualStyleBackColor = true;
+            buttonThree.Click += NumberButton_Clicked;
             // 
-            // button24
+            // buttonTwo
             // 
-            button24.Dock = DockStyle.Fill;
-            button24.Location = new Point(603, 398);
-            button24.Name = "button24";
-            button24.Size = new Size(194, 78);
-            button24.TabIndex = 23;
-            button24.Text = "button24";
-            button24.UseVisualStyleBackColor = true;
+            buttonTwo.Dock = DockStyle.Fill;
+            buttonTwo.Location = new Point(203, 319);
+            buttonTwo.Name = "buttonTwo";
+            buttonTwo.Size = new Size(194, 73);
+            buttonTwo.TabIndex = 17;
+            buttonTwo.Text = "2";
+            buttonTwo.UseVisualStyleBackColor = true;
+            buttonTwo.Click += NumberButton_Clicked;
+            // 
+            // buttonOne
+            // 
+            buttonOne.Dock = DockStyle.Fill;
+            buttonOne.Location = new Point(3, 319);
+            buttonOne.Name = "buttonOne";
+            buttonOne.Size = new Size(194, 73);
+            buttonOne.TabIndex = 16;
+            buttonOne.Text = "1";
+            buttonOne.UseVisualStyleBackColor = true;
+            buttonOne.Click += NumberButton_Clicked;
+            // 
+            // buttonSubtract
+            // 
+            buttonSubtract.Dock = DockStyle.Fill;
+            buttonSubtract.Location = new Point(603, 240);
+            buttonSubtract.Name = "buttonSubtract";
+            buttonSubtract.Size = new Size(194, 73);
+            buttonSubtract.TabIndex = 15;
+            buttonSubtract.Text = "-";
+            buttonSubtract.UseVisualStyleBackColor = true;
+            // 
+            // buttonSix
+            // 
+            buttonSix.Dock = DockStyle.Fill;
+            buttonSix.Location = new Point(403, 240);
+            buttonSix.Name = "buttonSix";
+            buttonSix.Size = new Size(194, 73);
+            buttonSix.TabIndex = 14;
+            buttonSix.Text = "6";
+            buttonSix.UseVisualStyleBackColor = true;
+            buttonSix.Click += NumberButton_Clicked;
+            // 
+            // buttonFive
+            // 
+            buttonFive.Dock = DockStyle.Fill;
+            buttonFive.Location = new Point(203, 240);
+            buttonFive.Name = "buttonFive";
+            buttonFive.Size = new Size(194, 73);
+            buttonFive.TabIndex = 13;
+            buttonFive.Text = "5";
+            buttonFive.UseVisualStyleBackColor = true;
+            buttonFive.Click += NumberButton_Clicked;
+            // 
+            // buttonFour
+            // 
+            buttonFour.Dock = DockStyle.Fill;
+            buttonFour.Location = new Point(3, 240);
+            buttonFour.Name = "buttonFour";
+            buttonFour.Size = new Size(194, 73);
+            buttonFour.TabIndex = 12;
+            buttonFour.Text = "4";
+            buttonFour.UseVisualStyleBackColor = true;
+            buttonFour.Click += NumberButton_Clicked;
+            // 
+            // buttonMultiply
+            // 
+            buttonMultiply.Dock = DockStyle.Fill;
+            buttonMultiply.Location = new Point(603, 161);
+            buttonMultiply.Name = "buttonMultiply";
+            buttonMultiply.Size = new Size(194, 73);
+            buttonMultiply.TabIndex = 11;
+            buttonMultiply.Text = "*";
+            buttonMultiply.UseVisualStyleBackColor = true;
+            // 
+            // buttonNine
+            // 
+            buttonNine.Dock = DockStyle.Fill;
+            buttonNine.Location = new Point(403, 161);
+            buttonNine.Name = "buttonNine";
+            buttonNine.Size = new Size(194, 73);
+            buttonNine.TabIndex = 10;
+            buttonNine.Text = "9";
+            buttonNine.UseVisualStyleBackColor = true;
+            buttonNine.Click += NumberButton_Clicked;
+            // 
+            // buttonEight
+            // 
+            buttonEight.Dock = DockStyle.Fill;
+            buttonEight.Location = new Point(203, 161);
+            buttonEight.Name = "buttonEight";
+            buttonEight.Size = new Size(194, 73);
+            buttonEight.TabIndex = 9;
+            buttonEight.Text = "8";
+            buttonEight.UseVisualStyleBackColor = true;
+            buttonEight.Click += NumberButton_Clicked;
+            // 
+            // buttonSeven
+            // 
+            buttonSeven.Dock = DockStyle.Fill;
+            buttonSeven.Location = new Point(3, 161);
+            buttonSeven.Name = "buttonSeven";
+            buttonSeven.Size = new Size(194, 73);
+            buttonSeven.TabIndex = 8;
+            buttonSeven.Text = "7";
+            buttonSeven.UseVisualStyleBackColor = true;
+            buttonSeven.Click += NumberButton_Clicked;
+            // 
+            // buttonDivide
+            // 
+            buttonDivide.Dock = DockStyle.Fill;
+            buttonDivide.Location = new Point(603, 82);
+            buttonDivide.Name = "buttonDivide";
+            buttonDivide.Size = new Size(194, 73);
+            buttonDivide.TabIndex = 7;
+            buttonDivide.Text = "/";
+            buttonDivide.UseVisualStyleBackColor = true;
+            // 
+            // button7
+            // 
+            button7.Dock = DockStyle.Fill;
+            button7.Location = new Point(403, 82);
+            button7.Name = "button7";
+            button7.Size = new Size(194, 73);
+            button7.TabIndex = 6;
+            button7.Text = "Placeholder";
+            button7.UseVisualStyleBackColor = true;
+            // 
+            // button6
+            // 
+            button6.Dock = DockStyle.Fill;
+            button6.Location = new Point(203, 82);
+            button6.Name = "button6";
+            button6.Size = new Size(194, 73);
+            button6.TabIndex = 5;
+            button6.Text = "Placeholder";
+            button6.UseVisualStyleBackColor = true;
+            // 
+            // button5
+            // 
+            button5.Dock = DockStyle.Fill;
+            button5.Location = new Point(3, 82);
+            button5.Name = "button5";
+            button5.Size = new Size(194, 73);
+            button5.TabIndex = 4;
+            button5.Text = "Placeholder";
+            button5.UseVisualStyleBackColor = true;
+            // 
+            // buttonBackSpace
+            // 
+            buttonBackSpace.Dock = DockStyle.Fill;
+            buttonBackSpace.Location = new Point(603, 3);
+            buttonBackSpace.Name = "buttonBackSpace";
+            buttonBackSpace.Size = new Size(194, 73);
+            buttonBackSpace.TabIndex = 3;
+            buttonBackSpace.Text = "<- backspace";
+            buttonBackSpace.UseVisualStyleBackColor = true;
+            // 
+            // buttonC
+            // 
+            buttonC.Dock = DockStyle.Fill;
+            buttonC.Location = new Point(403, 3);
+            buttonC.Name = "buttonC";
+            buttonC.Size = new Size(194, 73);
+            buttonC.TabIndex = 2;
+            buttonC.Text = "C";
+            buttonC.UseVisualStyleBackColor = true;
+            // 
+            // buttonCE
+            // 
+            buttonCE.Dock = DockStyle.Fill;
+            buttonCE.Location = new Point(203, 3);
+            buttonCE.Name = "buttonCE";
+            buttonCE.Size = new Size(194, 73);
+            buttonCE.TabIndex = 1;
+            buttonCE.Text = "CE";
+            buttonCE.UseVisualStyleBackColor = true;
+            // 
+            // buttonPercent
+            // 
+            buttonPercent.Dock = DockStyle.Fill;
+            buttonPercent.Location = new Point(3, 3);
+            buttonPercent.Name = "buttonPercent";
+            buttonPercent.Size = new Size(194, 73);
+            buttonPercent.TabIndex = 0;
+            buttonPercent.Text = "%";
+            buttonPercent.UseVisualStyleBackColor = true;
             // 
             // Form1
             // 
@@ -370,29 +382,29 @@
 
         private TextBox textBox1;
         private TableLayoutPanel tableLayoutPanel1;
-        private Button button24;
-        private Button button23;
-        private Button button22;
+        private Button buttonEqual;
+        private Button buttonDecimal;
+        private Button buttonZero;
         private Button button21;
-        private Button button20;
-        private Button button19;
-        private Button button18;
-        private Button button17;
-        private Button button16;
-        private Button button15;
-        private Button button14;
-        private Button button13;
-        private Button button12;
-        private Button button11;
-        private Button button10;
-        private Button button9;
-        private Button button8;
+        private Button buttonAdd;
+        private Button buttonThree;
+        private Button buttonTwo;
+        private Button buttonOne;
+        private Button buttonSubtract;
+        private Button buttonSix;
+        private Button buttonFive;
+        private Button buttonFour;
+        private Button buttonMultiply;
+        private Button buttonNine;
+        private Button buttonEight;
+        private Button buttonSeven;
+        private Button buttonDivide;
         private Button button7;
         private Button button6;
         private Button button5;
-        private Button button4;
-        private Button button3;
-        private Button button2;
-        private Button button1;
+        private Button buttonBackSpace;
+        private Button buttonC;
+        private Button buttonCE;
+        private Button buttonPercent;
     }
 }
