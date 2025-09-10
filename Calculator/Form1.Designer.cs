@@ -33,7 +33,6 @@
             buttonEqual = new Button();
             buttonDecimal = new Button();
             buttonZero = new Button();
-            button21 = new Button();
             buttonAdd = new Button();
             buttonThree = new Button();
             buttonTwo = new Button();
@@ -47,24 +46,26 @@
             buttonEight = new Button();
             buttonSeven = new Button();
             buttonDivide = new Button();
-            button7 = new Button();
-            button6 = new Button();
-            button5 = new Button();
             buttonBackSpace = new Button();
             buttonC = new Button();
             buttonCE = new Button();
             buttonPercent = new Button();
+            pictureBox1 = new PictureBox();
+            buttonHistory = new Button();
             tableLayoutPanel1.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             SuspendLayout();
             // 
             // textBox1
             // 
             textBox1.Dock = DockStyle.Top;
+            textBox1.Font = new Font("Segoe UI", 30F);
             textBox1.Location = new Point(0, 0);
             textBox1.Multiline = true;
             textBox1.Name = "textBox1";
-            textBox1.Size = new Size(800, 50);
+            textBox1.Size = new Size(800, 88);
             textBox1.TabIndex = 0;
+            textBox1.TextAlign = HorizontalAlignment.Right;
             textBox1.WordWrap = false;
             // 
             // tableLayoutPanel1
@@ -77,7 +78,6 @@
             tableLayoutPanel1.Controls.Add(buttonEqual, 3, 5);
             tableLayoutPanel1.Controls.Add(buttonDecimal, 2, 5);
             tableLayoutPanel1.Controls.Add(buttonZero, 1, 5);
-            tableLayoutPanel1.Controls.Add(button21, 0, 5);
             tableLayoutPanel1.Controls.Add(buttonAdd, 3, 4);
             tableLayoutPanel1.Controls.Add(buttonThree, 2, 4);
             tableLayoutPanel1.Controls.Add(buttonTwo, 1, 4);
@@ -91,15 +91,14 @@
             tableLayoutPanel1.Controls.Add(buttonEight, 1, 2);
             tableLayoutPanel1.Controls.Add(buttonSeven, 0, 2);
             tableLayoutPanel1.Controls.Add(buttonDivide, 3, 1);
-            tableLayoutPanel1.Controls.Add(button7, 2, 1);
-            tableLayoutPanel1.Controls.Add(button6, 1, 1);
-            tableLayoutPanel1.Controls.Add(button5, 0, 1);
             tableLayoutPanel1.Controls.Add(buttonBackSpace, 3, 0);
             tableLayoutPanel1.Controls.Add(buttonC, 2, 0);
             tableLayoutPanel1.Controls.Add(buttonCE, 1, 0);
             tableLayoutPanel1.Controls.Add(buttonPercent, 0, 0);
+            tableLayoutPanel1.Controls.Add(pictureBox1, 0, 5);
+            tableLayoutPanel1.Controls.Add(buttonHistory, 0, 1);
             tableLayoutPanel1.Dock = DockStyle.Fill;
-            tableLayoutPanel1.Location = new Point(0, 50);
+            tableLayoutPanel1.Location = new Point(0, 88);
             tableLayoutPanel1.Name = "tableLayoutPanel1";
             tableLayoutPanel1.RowCount = 6;
             tableLayoutPanel1.RowStyles.Add(new RowStyle(SizeType.Percent, 16.666666F));
@@ -108,26 +107,30 @@
             tableLayoutPanel1.RowStyles.Add(new RowStyle(SizeType.Percent, 16.666666F));
             tableLayoutPanel1.RowStyles.Add(new RowStyle(SizeType.Percent, 16.666666F));
             tableLayoutPanel1.RowStyles.Add(new RowStyle(SizeType.Percent, 16.666666F));
-            tableLayoutPanel1.Size = new Size(800, 479);
+            tableLayoutPanel1.RowStyles.Add(new RowStyle(SizeType.Absolute, 20F));
+            tableLayoutPanel1.Size = new Size(800, 441);
             tableLayoutPanel1.TabIndex = 1;
             tableLayoutPanel1.Click += NumberButton_Clicked;
             // 
             // buttonEqual
             // 
             buttonEqual.Dock = DockStyle.Fill;
-            buttonEqual.Location = new Point(603, 398);
+            buttonEqual.Font = new Font("Segoe UI", 15F);
+            buttonEqual.Location = new Point(603, 368);
             buttonEqual.Name = "buttonEqual";
-            buttonEqual.Size = new Size(194, 78);
+            buttonEqual.Size = new Size(194, 70);
             buttonEqual.TabIndex = 23;
             buttonEqual.Text = "=";
             buttonEqual.UseVisualStyleBackColor = true;
+            buttonEqual.Click += buttonEqual_Click;
             // 
             // buttonDecimal
             // 
             buttonDecimal.Dock = DockStyle.Fill;
-            buttonDecimal.Location = new Point(403, 398);
+            buttonDecimal.Font = new Font("Segoe UI", 15F);
+            buttonDecimal.Location = new Point(403, 368);
             buttonDecimal.Name = "buttonDecimal";
-            buttonDecimal.Size = new Size(194, 78);
+            buttonDecimal.Size = new Size(194, 70);
             buttonDecimal.TabIndex = 22;
             buttonDecimal.Text = ".";
             buttonDecimal.UseVisualStyleBackColor = true;
@@ -136,40 +139,34 @@
             // buttonZero
             // 
             buttonZero.Dock = DockStyle.Fill;
-            buttonZero.Location = new Point(203, 398);
+            buttonZero.Font = new Font("Segoe UI", 15F);
+            buttonZero.Location = new Point(203, 368);
             buttonZero.Name = "buttonZero";
-            buttonZero.Size = new Size(194, 78);
+            buttonZero.Size = new Size(194, 70);
             buttonZero.TabIndex = 21;
             buttonZero.Text = "0";
             buttonZero.UseVisualStyleBackColor = true;
             buttonZero.Click += NumberButton_Clicked;
             // 
-            // button21
-            // 
-            button21.Dock = DockStyle.Fill;
-            button21.Location = new Point(3, 398);
-            button21.Name = "button21";
-            button21.Size = new Size(194, 78);
-            button21.TabIndex = 20;
-            button21.Text = "Placeholder";
-            button21.UseVisualStyleBackColor = true;
-            // 
             // buttonAdd
             // 
             buttonAdd.Dock = DockStyle.Fill;
-            buttonAdd.Location = new Point(603, 319);
+            buttonAdd.Font = new Font("Segoe UI", 15F);
+            buttonAdd.Location = new Point(603, 295);
             buttonAdd.Name = "buttonAdd";
-            buttonAdd.Size = new Size(194, 73);
+            buttonAdd.Size = new Size(194, 67);
             buttonAdd.TabIndex = 19;
             buttonAdd.Text = "+";
             buttonAdd.UseVisualStyleBackColor = true;
+            buttonAdd.Click += OperatorButton_Click;
             // 
             // buttonThree
             // 
             buttonThree.Dock = DockStyle.Fill;
-            buttonThree.Location = new Point(403, 319);
+            buttonThree.Font = new Font("Segoe UI", 15F);
+            buttonThree.Location = new Point(403, 295);
             buttonThree.Name = "buttonThree";
-            buttonThree.Size = new Size(194, 73);
+            buttonThree.Size = new Size(194, 67);
             buttonThree.TabIndex = 18;
             buttonThree.Text = "3";
             buttonThree.UseVisualStyleBackColor = true;
@@ -178,9 +175,10 @@
             // buttonTwo
             // 
             buttonTwo.Dock = DockStyle.Fill;
-            buttonTwo.Location = new Point(203, 319);
+            buttonTwo.Font = new Font("Segoe UI", 15F);
+            buttonTwo.Location = new Point(203, 295);
             buttonTwo.Name = "buttonTwo";
-            buttonTwo.Size = new Size(194, 73);
+            buttonTwo.Size = new Size(194, 67);
             buttonTwo.TabIndex = 17;
             buttonTwo.Text = "2";
             buttonTwo.UseVisualStyleBackColor = true;
@@ -189,9 +187,10 @@
             // buttonOne
             // 
             buttonOne.Dock = DockStyle.Fill;
-            buttonOne.Location = new Point(3, 319);
+            buttonOne.Font = new Font("Segoe UI", 15F);
+            buttonOne.Location = new Point(3, 295);
             buttonOne.Name = "buttonOne";
-            buttonOne.Size = new Size(194, 73);
+            buttonOne.Size = new Size(194, 67);
             buttonOne.TabIndex = 16;
             buttonOne.Text = "1";
             buttonOne.UseVisualStyleBackColor = true;
@@ -200,19 +199,22 @@
             // buttonSubtract
             // 
             buttonSubtract.Dock = DockStyle.Fill;
-            buttonSubtract.Location = new Point(603, 240);
+            buttonSubtract.Font = new Font("Segoe UI", 15F);
+            buttonSubtract.Location = new Point(603, 222);
             buttonSubtract.Name = "buttonSubtract";
-            buttonSubtract.Size = new Size(194, 73);
+            buttonSubtract.Size = new Size(194, 67);
             buttonSubtract.TabIndex = 15;
             buttonSubtract.Text = "-";
             buttonSubtract.UseVisualStyleBackColor = true;
+            buttonSubtract.Click += OperatorButton_Click;
             // 
             // buttonSix
             // 
             buttonSix.Dock = DockStyle.Fill;
-            buttonSix.Location = new Point(403, 240);
+            buttonSix.Font = new Font("Segoe UI", 15F);
+            buttonSix.Location = new Point(403, 222);
             buttonSix.Name = "buttonSix";
-            buttonSix.Size = new Size(194, 73);
+            buttonSix.Size = new Size(194, 67);
             buttonSix.TabIndex = 14;
             buttonSix.Text = "6";
             buttonSix.UseVisualStyleBackColor = true;
@@ -221,9 +223,10 @@
             // buttonFive
             // 
             buttonFive.Dock = DockStyle.Fill;
-            buttonFive.Location = new Point(203, 240);
+            buttonFive.Font = new Font("Segoe UI", 15F);
+            buttonFive.Location = new Point(203, 222);
             buttonFive.Name = "buttonFive";
-            buttonFive.Size = new Size(194, 73);
+            buttonFive.Size = new Size(194, 67);
             buttonFive.TabIndex = 13;
             buttonFive.Text = "5";
             buttonFive.UseVisualStyleBackColor = true;
@@ -232,9 +235,10 @@
             // buttonFour
             // 
             buttonFour.Dock = DockStyle.Fill;
-            buttonFour.Location = new Point(3, 240);
+            buttonFour.Font = new Font("Segoe UI", 15F);
+            buttonFour.Location = new Point(3, 222);
             buttonFour.Name = "buttonFour";
-            buttonFour.Size = new Size(194, 73);
+            buttonFour.Size = new Size(194, 67);
             buttonFour.TabIndex = 12;
             buttonFour.Text = "4";
             buttonFour.UseVisualStyleBackColor = true;
@@ -243,19 +247,22 @@
             // buttonMultiply
             // 
             buttonMultiply.Dock = DockStyle.Fill;
-            buttonMultiply.Location = new Point(603, 161);
+            buttonMultiply.Font = new Font("Segoe UI", 15F);
+            buttonMultiply.Location = new Point(603, 149);
             buttonMultiply.Name = "buttonMultiply";
-            buttonMultiply.Size = new Size(194, 73);
+            buttonMultiply.Size = new Size(194, 67);
             buttonMultiply.TabIndex = 11;
             buttonMultiply.Text = "*";
             buttonMultiply.UseVisualStyleBackColor = true;
+            buttonMultiply.Click += OperatorButton_Click;
             // 
             // buttonNine
             // 
             buttonNine.Dock = DockStyle.Fill;
-            buttonNine.Location = new Point(403, 161);
+            buttonNine.Font = new Font("Segoe UI", 15F);
+            buttonNine.Location = new Point(403, 149);
             buttonNine.Name = "buttonNine";
-            buttonNine.Size = new Size(194, 73);
+            buttonNine.Size = new Size(194, 67);
             buttonNine.TabIndex = 10;
             buttonNine.Text = "9";
             buttonNine.UseVisualStyleBackColor = true;
@@ -264,9 +271,10 @@
             // buttonEight
             // 
             buttonEight.Dock = DockStyle.Fill;
-            buttonEight.Location = new Point(203, 161);
+            buttonEight.Font = new Font("Segoe UI", 15F);
+            buttonEight.Location = new Point(203, 149);
             buttonEight.Name = "buttonEight";
-            buttonEight.Size = new Size(194, 73);
+            buttonEight.Size = new Size(194, 67);
             buttonEight.TabIndex = 9;
             buttonEight.Text = "8";
             buttonEight.UseVisualStyleBackColor = true;
@@ -275,9 +283,10 @@
             // buttonSeven
             // 
             buttonSeven.Dock = DockStyle.Fill;
-            buttonSeven.Location = new Point(3, 161);
+            buttonSeven.Font = new Font("Segoe UI", 15F);
+            buttonSeven.Location = new Point(3, 149);
             buttonSeven.Name = "buttonSeven";
-            buttonSeven.Size = new Size(194, 73);
+            buttonSeven.Size = new Size(194, 67);
             buttonSeven.TabIndex = 8;
             buttonSeven.Text = "7";
             buttonSeven.UseVisualStyleBackColor = true;
@@ -286,82 +295,85 @@
             // buttonDivide
             // 
             buttonDivide.Dock = DockStyle.Fill;
-            buttonDivide.Location = new Point(603, 82);
+            buttonDivide.Font = new Font("Segoe UI", 15F);
+            buttonDivide.Location = new Point(603, 76);
             buttonDivide.Name = "buttonDivide";
-            buttonDivide.Size = new Size(194, 73);
+            buttonDivide.Size = new Size(194, 67);
             buttonDivide.TabIndex = 7;
             buttonDivide.Text = "/";
             buttonDivide.UseVisualStyleBackColor = true;
-            // 
-            // button7
-            // 
-            button7.Dock = DockStyle.Fill;
-            button7.Location = new Point(403, 82);
-            button7.Name = "button7";
-            button7.Size = new Size(194, 73);
-            button7.TabIndex = 6;
-            button7.Text = "Placeholder";
-            button7.UseVisualStyleBackColor = true;
-            // 
-            // button6
-            // 
-            button6.Dock = DockStyle.Fill;
-            button6.Location = new Point(203, 82);
-            button6.Name = "button6";
-            button6.Size = new Size(194, 73);
-            button6.TabIndex = 5;
-            button6.Text = "Placeholder";
-            button6.UseVisualStyleBackColor = true;
-            // 
-            // button5
-            // 
-            button5.Dock = DockStyle.Fill;
-            button5.Location = new Point(3, 82);
-            button5.Name = "button5";
-            button5.Size = new Size(194, 73);
-            button5.TabIndex = 4;
-            button5.Text = "Placeholder";
-            button5.UseVisualStyleBackColor = true;
+            buttonDivide.Click += OperatorButton_Click;
             // 
             // buttonBackSpace
             // 
             buttonBackSpace.Dock = DockStyle.Fill;
+            buttonBackSpace.Font = new Font("Segoe UI", 15F);
             buttonBackSpace.Location = new Point(603, 3);
             buttonBackSpace.Name = "buttonBackSpace";
-            buttonBackSpace.Size = new Size(194, 73);
+            buttonBackSpace.Size = new Size(194, 67);
             buttonBackSpace.TabIndex = 3;
             buttonBackSpace.Text = "<- backspace";
             buttonBackSpace.UseVisualStyleBackColor = true;
+            buttonBackSpace.Click += buttonBackSpace_Click;
             // 
             // buttonC
             // 
             buttonC.Dock = DockStyle.Fill;
+            buttonC.Font = new Font("Segoe UI", 15F);
             buttonC.Location = new Point(403, 3);
             buttonC.Name = "buttonC";
-            buttonC.Size = new Size(194, 73);
+            buttonC.Size = new Size(194, 67);
             buttonC.TabIndex = 2;
             buttonC.Text = "C";
             buttonC.UseVisualStyleBackColor = true;
+            buttonC.Click += buttonC_Click;
             // 
             // buttonCE
             // 
             buttonCE.Dock = DockStyle.Fill;
+            buttonCE.Font = new Font("Segoe UI", 15F);
             buttonCE.Location = new Point(203, 3);
             buttonCE.Name = "buttonCE";
-            buttonCE.Size = new Size(194, 73);
+            buttonCE.Size = new Size(194, 67);
             buttonCE.TabIndex = 1;
             buttonCE.Text = "CE";
             buttonCE.UseVisualStyleBackColor = true;
+            buttonCE.Click += buttonCE_Click;
             // 
             // buttonPercent
             // 
             buttonPercent.Dock = DockStyle.Fill;
+            buttonPercent.Font = new Font("Segoe UI", 15F);
             buttonPercent.Location = new Point(3, 3);
             buttonPercent.Name = "buttonPercent";
-            buttonPercent.Size = new Size(194, 73);
+            buttonPercent.Size = new Size(194, 67);
             buttonPercent.TabIndex = 0;
             buttonPercent.Text = "%";
             buttonPercent.UseVisualStyleBackColor = true;
+            // 
+            // pictureBox1
+            // 
+            pictureBox1.Dock = DockStyle.Fill;
+            pictureBox1.Image = Properties.Resources.park_dayoung;
+            pictureBox1.Location = new Point(3, 368);
+            pictureBox1.Name = "pictureBox1";
+            pictureBox1.Size = new Size(194, 70);
+            pictureBox1.TabIndex = 24;
+            pictureBox1.TabStop = false;
+            pictureBox1.Click += pictureBox1_Click;
+            // 
+            // buttonHistory
+            // 
+            tableLayoutPanel1.SetColumnSpan(buttonHistory, 3);
+            buttonHistory.Dock = DockStyle.Fill;
+            buttonHistory.Font = new Font("Segoe UI", 15F);
+            buttonHistory.Location = new Point(3, 76);
+            buttonHistory.Name = "buttonHistory";
+            buttonHistory.Size = new Size(594, 67);
+            buttonHistory.TabIndex = 25;
+            buttonHistory.Text = "History";
+            buttonHistory.UseVisualStyleBackColor = true;
+            buttonHistory.Click += buttonHistory_Click;
             // 
             // Form1
             // 
@@ -374,6 +386,7 @@
             Text = "Form1";
             Load += Form1_Load;
             tableLayoutPanel1.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -385,7 +398,6 @@
         private Button buttonEqual;
         private Button buttonDecimal;
         private Button buttonZero;
-        private Button button21;
         private Button buttonAdd;
         private Button buttonThree;
         private Button buttonTwo;
@@ -399,12 +411,11 @@
         private Button buttonEight;
         private Button buttonSeven;
         private Button buttonDivide;
-        private Button button7;
-        private Button button6;
-        private Button button5;
         private Button buttonBackSpace;
         private Button buttonC;
         private Button buttonCE;
         private Button buttonPercent;
+        private PictureBox pictureBox1;
+        private Button buttonHistory;
     }
 }
